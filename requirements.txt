@@ -1,0 +1,6 @@
+kafka-python
+pandas
+streamlit
+fastapi
+uvicorn
+sqlalchemy
